@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hair Studio de Luxe | Edappal</title>
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css">
+  <script src="/main.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="navbar">
+    <div class="nav__inner">
+      <a href="index.html" class="nav__logo">
+        <div class="logo-mark">
+          <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+            <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1.5"/>
+            <path d="M20 18 Q30 12 40 18 L38 42 Q30 48 22 42 Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+            <path d="M24 26 Q30 22 36 26" stroke="currentColor" stroke-width="1" fill="none"/>
+            <path d="M30 22 L30 40" stroke="currentColor" stroke-width="1" fill="none"/>
+            <circle cx="30" cy="30" r="3" fill="currentColor" opacity="0.6"/>
+            <path d="M18 30 L42 30" stroke="currentColor" stroke-width="0.8" fill="none" opacity="0.4"/>
+          </svg>
+        </div>
+        <div class="logo-text">
+          <span class="logo-name">Hair Studio</span>
+          <span class="logo-sub">de Luxe</span>
+        </div>
+      </a>
+      <button class="nav__toggle" id="navToggle" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html" class="nav__cta">Book Now</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero__bg">
+      <div class="hero__grain"></div>
+      <div class="hero__orb hero__orb--1"></div>
+      <div class="hero__orb hero__orb--2"></div>
+    </div>
+    <div class="hero__content">
+      <p class="hero__eyebrow reveal">Edappal's Premier Beauty Studio</p>
+      <h1 class="hero__title reveal reveal--delay-1">
+        Where Beauty<br/><em>Meets Luxury</em>
+      </h1>
+      <p class="hero__desc reveal reveal--delay-2">
+        Indulge in transformative beauty experiences crafted by expert stylists. From bridal perfection to everyday elegance — your beauty story starts here.
+      </p>
+      <div class="hero__actions reveal reveal--delay-3">
+        <a href="contact.html" class="btn btn--primary">Book an Appointment</a>
+        <a href="services.html" class="btn btn--ghost">Explore Services</a>
+      </div>
+    </div>
+    <div class="hero__scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Haircut</span><span class="dot">✦</span>
+      <span>Balayage</span><span class="dot">✦</span>
+      <span>Bridal Services</span><span class="dot">✦</span>
+      <span>Facials</span><span class="dot">✦</span>
+      <span>Make-up</span><span class="dot">✦</span>
+      <span>Skin Care</span><span class="dot">✦</span>
+      <span>Manicure & Pedicure</span><span class="dot">✦</span>
+      <span>Body Waxing</span><span class="dot">✦</span>
+      <span>Hairstyling</span><span class="dot">✦</span>
+      <!-- duplicate for seamless loop -->
+      <span>Haircut</span><span class="dot">✦</span>
+      <span>Balayage</span><span class="dot">✦</span>
+      <span>Bridal Services</span><span class="dot">✦</span>
+      <span>Facials</span><span class="dot">✦</span>
+      <span>Make-up</span><span class="dot">✦</span>
+      <span>Skin Care</span><span class="dot">✦</span>
+      <span>Manicure & Pedicure</span><span class="dot">✦</span>
+      <span>Body Waxing</span><span class="dot">✦</span>
+      <span>Hairstyling</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- FEATURED SERVICES -->
+  <section class="section services-preview" id="services">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">What We Offer</p>
+        <h2 class="section__title">Curated Services<br/><em>for Every You</em></h2>
+      </div>
+      <div class="services-grid">
+        <div class="service-card" data-index="01">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M20 8 Q28 14 28 22 Q28 30 20 34 Q12 30 12 22 Q12 14 20 8Z" stroke="currentColor" stroke-width="1.2" fill="none"/><line x1="20" y1="8" x2="20" y2="34" stroke="currentColor" stroke-width="0.8" opacity="0.5"/></svg>
+          </div>
+          <h3>Haircut & Styling</h3>
+          <p>Precision cuts and show-stopping styles tailored to your face shape and personality.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card" data-index="02">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><circle cx="20" cy="20" r="10" stroke="currentColor" stroke-width="1.2" fill="none"/><circle cx="20" cy="20" r="4" fill="currentColor" opacity="0.4"/><path d="M20 6 L20 10 M20 30 L20 34 M6 20 L10 20 M30 20 L34 20" stroke="currentColor" stroke-width="1"/></svg>
+          </div>
+          <h3>Bridal Services</h3>
+          <p>Your wedding day deserves perfection. Bridal packages designed to make you radiant.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card" data-index="03">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M10 28 Q14 18 20 14 Q26 18 30 28" stroke="currentColor" stroke-width="1.2" fill="none"/><ellipse cx="20" cy="12" rx="4" ry="5" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+          </div>
+          <h3>Skin Care & Facials</h3>
+          <p>Rejuvenating treatments including acne care, deep facials, and glow therapies.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card" data-index="04">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M14 32 L14 20 Q14 12 20 10 Q26 12 26 20 L26 32" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M10 32 L30 32" stroke="currentColor" stroke-width="1.2"/><path d="M17 22 Q20 20 23 22" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+          </div>
+          <h3>Make-up</h3>
+          <p>From subtle day looks to dramatic evening glamour — expert artistry for every occasion.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card" data-index="05">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><rect x="12" y="16" width="16" height="14" rx="2" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M16 16 Q16 10 20 10 Q24 10 24 16" stroke="currentColor" stroke-width="1.2" fill="none"/><circle cx="20" cy="23" r="2" fill="currentColor" opacity="0.5"/></svg>
+          </div>
+          <h3>Balayage & Colour</h3>
+          <p>Sun-kissed balayage, vibrant colours, and expert highlights for a fresh transformation.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+        <div class="service-card" data-index="06">
+          <div class="service-card__icon">
+            <svg viewBox="0 0 40 40" fill="none"><path d="M14 30 Q12 22 16 16 Q20 12 24 16 Q28 22 26 30" stroke="currentColor" stroke-width="1.2" fill="none"/><path d="M14 30 Q20 34 26 30" stroke="currentColor" stroke-width="1.2" fill="none"/><circle cx="20" cy="14" r="3" stroke="currentColor" stroke-width="1" fill="none"/></svg>
+          </div>
+          <h3>Manicure & Pedicure</h3>
+          <p>Pamper yourself with luxurious nail treatments from head to toe.</p>
+          <a href="services.html" class="service-link">Learn more →</a>
+        </div>
+      </div>
+      <div class="section__footer">
+        <a href="services.html" class="btn btn--outline">View All Services</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT STRIP -->
+  <section class="about-strip">
+    <div class="about-strip__inner container">
+      <div class="about-strip__text">
+        <p class="section__label">Our Story</p>
+        <h2>Crafting Confidence<br/><em>Since Day One</em></h2>
+        <p>Hair Studio de Luxe was founded with a single mission — to deliver world-class beauty experiences in the heart of Edappal. Our team of passionate professionals continually trains in the latest techniques to bring you the very best.</p>
+        <a href="about.html" class="btn btn--primary">Meet Our Team</a>
+      </div>
+      <div class="about-strip__visual">
+        <div class="about-box">
+          <div class="about-box__stat"><span class="num">500<em>+</em></span><span class="label">Happy Clients</span></div>
+          <div class="about-box__stat"><span class="num">15<em>+</em></span><span class="label">Expert Stylists</span></div>
+          <div class="about-box__stat"><span class="num">5<em>★</em></span><span class="label">Google Rating</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section__header">
+        <p class="section__label">What Clients Say</p>
+        <h2 class="section__title">Real Stories,<br/><em>Real Results</em></h2>
+      </div>
+      <div class="reviews-grid">
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"I had a truly relaxing spa experience with Sonia at Hair Studio de Luxe. She was attentive and professional, making the whole session feel special. The massage was excellent — soothing and rejuvenating."</p>
+          <div class="review-author">
+            <div class="review-avatar">S</div>
+            <div>
+              <strong>Sunesha Sunny</strong>
+              <span>a month ago</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"I've already been here 3 times! I came to shape my brows and trim my hair — I got Anjana as my hairstylist. She is kind, easy to get along with, and her skills are incredible."</p>
+          <div class="review-author">
+            <div class="review-avatar">N</div>
+            <div>
+              <strong>Nibrasunnissa EP</strong>
+              <span>2 months ago</span>
+            </div>
+          </div>
+        </div>
+        <div class="review-card">
+          <div class="review-stars">★★★★★</div>
+          <p>"I recently got a layer cut and it turned out amazing! The way they styled my hair was just perfect. Ms. Sarangi (Manager) was incredibly helpful and professional. Truly a great experience!"</p>
+          <div class="review-author">
+            <div class="review-avatar">A</div>
+            <div>
+              <strong>Anjana Vydier</strong>
+              <span>3 months ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <section class="cta-banner">
+    <div class="cta-banner__bg"></div>
+    <div class="container cta-banner__inner">
+      <h2>Ready for Your<br/><em>Transformation?</em></h2>
+      <p>Step into luxury. Book your appointment today and let our experts create your perfect look.</p>
+      <a href="contact.html" class="btn btn--light">Book Now — It's Easy</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a href="index.html" class="nav__logo">
+          <div class="logo-mark">
+            <svg viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" class="logo-svg">
+              <circle cx="30" cy="30" r="28" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M20 18 Q30 12 40 18 L38 42 Q30 48 22 42 Z" stroke="currentColor" stroke-width="1.2" fill="none"/>
+              <path d="M24 26 Q30 22 36 26" stroke="currentColor" stroke-width="1" fill="none"/>
+              <path d="M30 22 L30 40" stroke="currentColor" stroke-width="1" fill="none"/>
+              <circle cx="30" cy="30" r="3" fill="currentColor" opacity="0.6"/>
+            </svg>
+          </div>
+          <div class="logo-text">
+            <span class="logo-name">Hair Studio</span>
+            <span class="logo-sub">de Luxe</span>
+          </div>
+        </a>
+        <p>Your premier destination for beauty and wellness in Edappal, Kerala.</p>
+      </div>
+      <div class="footer__links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer__links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="services.html">Haircut & Styling</a></li>
+          <li><a href="services.html">Bridal Services</a></li>
+          <li><a href="services.html">Skin Care & Facials</a></li>
+          <li><a href="services.html">Make-up</a></li>
+          <li><a href="services.html">Manicure & Pedicure</a></li>
+        </ul>
+      </div>
+      <div class="footer__contact">
+        <h4>Visit Us</h4>
+        <p>Edappal, Kerala, India</p>
+        <a href="tel:+919072033320" class="footer__phone">+91 90720 33320</a>
+        <p class="footer__hours">Mon–Sat: 9am – 8pm<br/>Sunday: 10am – 6pm</p>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <p>© 2025 Hair Studio de Luxe. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOAT -->
+  <a href="https://wa.me/919072033320" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
